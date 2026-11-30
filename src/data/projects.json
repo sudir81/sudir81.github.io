@@ -110,6 +110,26 @@
     "images": []
   },
   {
+    "slug": "sudir81-github-io",
+    "name": "sudir81.github.io",
+    "description": "Static portfolio built with Astro, TypeScript and Tailwind CSS. Live at https://sudir81.github.io.",
+    "category": "Other",
+    "featured": false,
+    "languages": [
+      "Astro",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
+    "topics": [],
+    "url": "https://github.com/sudir81/sudir81.github.io",
+    "homepage": null,
+    "updatedAt": "2026-11-23T17:21:28Z",
+    "hasReadme": true,
+    "readmeSummary": "Static portfolio built with Astro, TypeScript and Tailwind CSS. Live at https://sudir81.github.io.",
+    "images": []
+  },
+  {
     "slug": "banking-microservices",
     "name": "banking-microservices",
     "description": "banking microservices (TODO: add description)",
@@ -154,26 +174,6 @@
     "updatedAt": "2026-11-18T04:39:04Z",
     "hasReadme": false,
     "readmeSummary": null,
-    "images": []
-  },
-  {
-    "slug": "sudir81-github-io",
-    "name": "sudir81.github.io",
-    "description": "Static portfolio built with Astro, TypeScript and Tailwind CSS. Live at https://sudir81.github.io.",
-    "category": "Other",
-    "featured": false,
-    "languages": [
-      "Astro",
-      "TypeScript",
-      "CSS",
-      "JavaScript"
-    ],
-    "topics": [],
-    "url": "https://github.com/sudir81/sudir81.github.io",
-    "homepage": null,
-    "updatedAt": "2026-11-16T14:45:43Z",
-    "hasReadme": true,
-    "readmeSummary": "Static portfolio built with Astro, TypeScript and Tailwind CSS. Live at https://sudir81.github.io.",
     "images": []
   },
   {
